@@ -4,8 +4,9 @@
 - 📫 How to reach me: aalsadah@ucsd.edu
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: My favorite book/s are the Lord of the Rings Trilogy
+- 
+aalsadah/Resume Fall 2025 Ali AlSadah.docx.pdf
 
-<a href="aalsadah/Resume Fall 2025 Ali AlSadah.docx.pdf" class="image fit"></a>
 <!--
 **aalsadah/aalsadah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
