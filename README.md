@@ -5,7 +5,7 @@
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: My favorite book/s are the Lord of the Rings Trilogy
 - 
-aalsadah/Resume Fall 2025 Ali AlSadah.docx.pdf
+https://github.com/aalsadah/aalsadah/blob/b44ec9fe89e2cc5ff90aa242f1245c065bfbe3d5/Resume%20Fall%202025%20Ali%20AlSadah.docx.pdf
 
 <!--
 **aalsadah/aalsadah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
